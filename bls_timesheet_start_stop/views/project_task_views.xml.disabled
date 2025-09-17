@@ -1,0 +1,14 @@
+<odoo>
+  <!-- If you want to show start/stop on task timesheet tab via studio/inherit -->
+  <record id="view_task_form_timesheet_start_stop" model="ir.ui.view">
+    <field name="name">project.task.form.timesheet.start.stop</field>
+    <field name="model">project.task</field>
+    <field name="inherit_id" ref="project.view_task_form2"/>
+    <field name="arch" type="xml">
+      <xpath expr="//page[@name='timesheets']//field[@name='timesheet_ids']/tree" position="inside">
+        <field name="start_time" optional="hide"/>
+        <field name="stop_time" optional="hide"/>
+      </xpath>
+    </field>
+  </record>
+</odoo>
